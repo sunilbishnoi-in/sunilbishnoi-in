@@ -1,71 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Sunil Bishnoi — Freelance Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Sunil Bishnoi — Freelance Full-Stack Developer">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="55%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#0D2829" />
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0A222E" />
     </linearGradient>
-    <radialGradient id="glow1" cx="85%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0" />
+    <radialGradient id="glowSapphire" cx="12%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#0F52BA" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0F52BA" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow2" cx="15%" cy="85%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <radialGradient id="glowEmerald" cx="88%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#00A86B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00A86B" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2DD4BF" />
-      <stop offset="100%" stop-color="#38BDF8" />
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#0F52BA" />
+      <stop offset="100%" stop-color="#00A86B" />
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
     </pattern>
   </defs>
 
-  <rect width="1200" height="280" rx="16" fill="url(#bg)" />
-  <rect width="1200" height="280" rx="16" fill="url(#grid)" />
-  <rect width="1200" height="280" rx="16" fill="url(#glow1)" />
-  <rect width="1200" height="280" rx="16" fill="url(#glow2)" />
-  <rect x="1" y="1" width="1198" height="278" rx="15" fill="none" stroke="#1E293B" stroke-width="2" />
+  <!-- Canvas -->
+  <rect width="1200" height="310" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="310" rx="16" fill="url(#dotGrid)" />
+  <rect width="1200" height="310" rx="16" fill="url(#glowSapphire)" />
+  <rect width="1200" height="310" rx="16" fill="url(#glowEmerald)" />
+  <rect x="1" y="1" width="1198" height="308" rx="15" fill="none" stroke="#1E293B" stroke-width="2" />
 
-  <!-- Top accent bar -->
-  <rect x="64" y="48" width="56" height="4" rx="2" fill="url(#accent)" />
+  <!-- Top Accent & Role Tag -->
+  <rect x="64" y="42" width="64" height="4" rx="2" fill="url(#accentBar)" />
+  <text x="142" y="48" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">FULL-STACK ENGINEERING &amp; AUTOMATION</text>
 
-  <!-- Status pill -->
-  <rect x="926" y="42" width="210" height="32" rx="16" fill="#0F2928" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1" />
-  <circle cx="946" cy="58" r="4.5" fill="#2DD4BF" />
-  <text x="960" y="63" fill="#CCFBF1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.4">AVAILABLE FOR FREELANCE</text>
+  <!-- Availability Pill -->
+  <rect x="920" y="32" width="216" height="32" rx="16" fill="#0D2824" stroke="#00A86B" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="940" cy="48" r="4.5" fill="#10B981" />
+  <text x="954" y="53" fill="#D1FAE5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.5">AVAILABLE FOR FREELANCE</text>
 
-  <!-- Main Heading -->
-  <text x="64" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Sunil Bishnoi</text>
+  <!-- Name & Headline -->
+  <text x="64" y="108" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Sunil Bishnoi</text>
+  <text x="64" y="146" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Freelance Full-Stack Developer  •  Web Apps, Mobile &amp; Workflow Automation</text>
+  <text x="64" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Architecting production platforms with TypeScript, Next.js, Python, Supabase, Vercel &amp; Cloudflare</text>
 
-  <!-- Subtitle -->
-  <text x="64" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">Freelance Full-Stack Developer  •  Web Platforms &amp; Workflow Automation</text>
+  <!-- Hairline Divider -->
+  <line x1="64" y1="202" x2="1136" y2="202" stroke="#1E293B" stroke-width="1.5" />
 
-  <!-- Divider -->
-  <line x1="64" y1="184" x2="1136" y2="184" stroke="#1E293B" stroke-width="1.5" />
+  <!-- Core Stack Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="64" y="226" width="96" height="32" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1" />
+    <text x="112" y="247" text-anchor="middle" fill="#E2E8F0">TypeScript</text>
 
-  <!-- Tech stack pills -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
-    <rect x="64" y="206" width="102" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <text x="115" y="227" text-anchor="middle" fill="#E2E8F0">TypeScript</text>
+    <rect x="170" y="226" width="84" height="32" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1" />
+    <text x="212" y="247" text-anchor="middle" fill="#E2E8F0">Next.js</text>
 
-    <rect x="178" y="206" width="76" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <text x="216" y="227" text-anchor="middle" fill="#E2E8F0">React</text>
+    <rect x="264" y="226" width="74" height="32" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1" />
+    <text x="301" y="247" text-anchor="middle" fill="#E2E8F0">React</text>
 
-    <rect x="266" y="206" width="84" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <text x="308" y="227" text-anchor="middle" fill="#E2E8F0">Next.js</text>
+    <rect x="348" y="226" width="78" height="32" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1" />
+    <text x="387" y="247" text-anchor="middle" fill="#E2E8F0">Python</text>
 
-    <rect x="362" y="206" width="82" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <text x="403" y="227" text-anchor="middle" fill="#E2E8F0">Python</text>
+    <rect x="436" y="226" width="94" height="32" rx="8" fill="#131B2E" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+    <text x="483" y="247" text-anchor="middle" fill="#A7F3D0">Supabase</text>
 
-    <rect x="456" y="206" width="106" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <text x="509" y="227" text-anchor="middle" fill="#E2E8F0">Cloudflare</text>
+    <rect x="540" y="226" width="78" height="32" rx="8" fill="#131B2E" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1" />
+    <text x="579" y="247" text-anchor="middle" fill="#E0F2FE">Vercel</text>
 
-    <rect x="574" y="206" width="152" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-    <text x="650" y="227" text-anchor="middle" fill="#E2E8F0">Google Workspace</text>
+    <rect x="628" y="226" width="102" height="32" rx="8" fill="#131B2E" stroke="#334155" stroke-width="1" />
+    <text x="679" y="247" text-anchor="middle" fill="#E2E8F0">Cloudflare</text>
   </g>
 
-  <!-- Right contact label -->
-  <text x="1136" y="227" text-anchor="end" fill="#5EEAD4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">sunilbishnoi.co.in  •  contact@sunilbishnoi.co.in</text>
+  <!-- Contact Footer -->
+  <text x="1136" y="247" text-anchor="end" fill="#5EEAD4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">sunilbishnoi.co.in  •  contact@sunilbishnoi.co.in</text>
 </svg>
