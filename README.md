@@ -1,11 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f766e&height=210&section=header&text=Sunil%20Bishnoi&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Freelance%20Full-Stack%20Developer%20%E2%80%A2%20Web%20%26%20Automation%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Sunil Bishnoi Banner" />
-
   <a href="https://sunilbishnoi.co.in">
-    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=20&duration=3200&pause=1000&color=0F766E&center=true&vCenter=true&width=640&lines=Full-Stack+Web+%26+Application+Developer;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Python;Workflow+Automation+%26+Business+Systems;Available+for+Freelance+Projects" alt="Typing SVG" />
+    <img src="./banner.svg" width="100%" alt="Sunil Bishnoi — Freelance Full-Stack Developer" />
   </a>
 
-  <br />
+  <br /><br />
 
   <a href="https://sunilbishnoi.co.in">
     <img src="https://img.shields.io/badge/Portfolio-sunilbishnoi.co.in-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
@@ -71,7 +69,3 @@ I am a **Freelance Full-Stack Developer** based in **India**, specializing in bu
 
 - **Website:** [sunilbishnoi.co.in](https://sunilbishnoi.co.in)
 - **Email:** [contact@sunilbishnoi.co.in](mailto:contact@sunilbishnoi.co.in)
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
-</div>
